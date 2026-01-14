@@ -1,0 +1,1482 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Resource Files\dll">
+      <UniqueIdentifier>{19e15662-4c12-4a34-ae26-f1e4c55e2ed6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\dll\soundtouch">
+      <UniqueIdentifier>{32f7e60d-8013-4bc5-97f2-ea46ff0eb44c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine">
+      <UniqueIdentifier>{dd0f627e-1b27-4b22-bd33-cc62510e3a5a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example">
+      <UniqueIdentifier>{787b06ce-3059-4eaa-b49a-4134cb25205d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font">
+      <UniqueIdentifier>{7e18b547-b2a2-46d4-8735-e97fa50deb52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\shader">
+      <UniqueIdentifier>{6e6c20ba-4683-4351-a296-e48fc1bd13b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\soundfont">
+      <UniqueIdentifier>{4c0a52c1-e26c-4fb0-8f66-9d159a27e1ab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\texture">
+      <UniqueIdentifier>{c2c61b9f-26e5-4d11-af08-b440078e2859}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\fontawesome">
+      <UniqueIdentifier>{ab17fde8-8462-494e-83c4-a2c8282a848f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\materialdesignicons">
+      <UniqueIdentifier>{8b14efac-ff68-46db-8547-a9449e1b81b2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\mplus">
+      <UniqueIdentifier>{90f12eb8-452b-4c24-b387-90d6f03cf8aa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\noto-cjk">
+      <UniqueIdentifier>{e515dda5-8ec6-467d-ad63-4473ba6a2bb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\noto-emoji">
+      <UniqueIdentifier>{bf0377f2-4172-4f4c-92fa-28160e525693}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\shader\d3d11">
+      <UniqueIdentifier>{4da703f4-3907-44b1-a9c9-abe785f834e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\shader\glsl">
+      <UniqueIdentifier>{129c7b8e-3369-41b7-ba3c-5cd490396ffb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\texture\box-shadow">
+      <UniqueIdentifier>{8c8c80fe-a6dc-452d-b92d-fbb22ec16326}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\font">
+      <UniqueIdentifier>{75d01503-f48f-428a-90ea-7df5461128ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\geojson">
+      <UniqueIdentifier>{4dad8534-6903-4539-ac54-4eb4a91ef18c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\gif">
+      <UniqueIdentifier>{5b874bd1-5071-4d6e-8a59-d871a49831ac}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\json">
+      <UniqueIdentifier>{b673d272-5c92-4f7c-80db-e3fd9ac64fb7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\midi">
+      <UniqueIdentifier>{49df1a08-f14e-4324-b53c-edfbc459a304}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\obj">
+      <UniqueIdentifier>{ab29e3f5-96cd-4f71-848d-87152c85d0b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\objdetect">
+      <UniqueIdentifier>{0ae9e42f-936c-472d-ab58-e02078fcbe04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\shader">
+      <UniqueIdentifier>{b04b2902-e5ba-41ff-9dc0-39100d77cad9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\spritesheet">
+      <UniqueIdentifier>{c980c9fe-5b8c-47e4-b80b-815bfc8455bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\svg">
+      <UniqueIdentifier>{fc9cb198-2447-4107-ba16-345b2b7959a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\texture">
+      <UniqueIdentifier>{1bcdbb58-4b57-468a-a70c-cc597a172ac8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\video">
+      <UniqueIdentifier>{6bbcd10e-58c0-457a-a765-a77e07e9b264}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\zip">
+      <UniqueIdentifier>{72342ac7-0912-41d2-876e-f9d8459541bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\font\DotGothic16">
+      <UniqueIdentifier>{50046b74-592f-41de-868d-8108b662b584}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\font\RocknRoll">
+      <UniqueIdentifier>{e8c9aeb9-4699-4e00-bbc0-e76432aadd98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\objdetect\haarcascade">
+      <UniqueIdentifier>{2f7cb5ee-6376-4043-80f7-ef181eec1f35}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\shader\glsl">
+      <UniqueIdentifier>{7959c616-7399-41db-b147-0d96a63ffcc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\shader\hlsl">
+      <UniqueIdentifier>{731ce1c7-c198-470e-a218-f260ab7587b4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\csv">
+      <UniqueIdentifier>{6a4aeb01-c411-4aa5-a0f6-08dcc4c37d41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\ini">
+      <UniqueIdentifier>{0138aba9-47ad-4016-912a-ca63c37a0683}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\script">
+      <UniqueIdentifier>{a98f9989-f4e1-493e-bc54-b8c75341364f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\toml">
+      <UniqueIdentifier>{22815459-028c-4382-8622-0895878434fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\txt">
+      <UniqueIdentifier>{cd366a70-35b6-47c7-9d2e-e3a6180490bc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\example\xml">
+      <UniqueIdentifier>{adda71c0-38fa-4ca2-91b9-e1e4039183dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\engine\font\min">
+      <UniqueIdentifier>{1b103960-f11a-4515-b4f1-f59333ce00d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{6aa02a21-66fc-47be-a39e-140ae2071aad}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Scenes">
+      <UniqueIdentifier>{05e6fe63-9a26-455e-a987-c59c02bd8a6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Components">
+      <UniqueIdentifier>{aa36723b-aa18-4807-86e0-5fec2558d921}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Utility">
+      <UniqueIdentifier>{b30ee151-4709-4f6a-a315-e34e51d54d74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\App">
+      <UniqueIdentifier>{f416bec7-09e9-4a7b-bec2-1aa698a760fe}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Utility\Singleton">
+      <UniqueIdentifier>{55d674a0-25ca-458c-a276-15185e48464c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Components\Shapes">
+      <UniqueIdentifier>{ef7ca268-58ba-4462-93dc-645201b42e1f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Utility\SaveLoad">
+      <UniqueIdentifier>{e3f6e57b-0975-4a30-9548-267f613dde85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Components\Collider">
+      <UniqueIdentifier>{85f3425a-c14a-44e0-8e1d-afbf23bc2833}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\Components\UI">
+      <UniqueIdentifier>{b932af66-aca8-461b-8f06-3f5aed1fbd2f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\App\Manager">
+      <UniqueIdentifier>{e9f1add1-d9cb-4b22-8b70-0080f8a83c74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects">
+      <UniqueIdentifier>{18540bc6-3ac5-4e8a-a3a2-8e55ba6d9da3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Actor">
+      <UniqueIdentifier>{890135c2-5e56-4889-90f2-a60ef70190d4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Item">
+      <UniqueIdentifier>{f703bc54-658e-4f75-87ab-667381c2b684}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Bullet">
+      <UniqueIdentifier>{95fbd66b-edf5-4593-8ec5-1ec76ede2bb9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\UI">
+      <UniqueIdentifier>{b2238fea-fff5-4df5-85df-9c2abe57ffda}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Actor\Player">
+      <UniqueIdentifier>{9e14bdd8-b218-4751-af94-920e9b5f4de3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Actor\Enemies">
+      <UniqueIdentifier>{dbdf4af6-3d0e-4768-a079-2c1363c2e4de}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Ambient">
+      <UniqueIdentifier>{b09207d7-b6fe-41e1-a5e7-9aa764603424}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Bullet\ShotPattern">
+      <UniqueIdentifier>{775af074-fb67-44d8-bdc8-d57be976b2e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Shaders">
+      <UniqueIdentifier>{febf6612-ea3e-4b49-89b8-375f07f726ea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\UI\Controller">
+      <UniqueIdentifier>{189317f4-7762-475c-92e0-764f892eb506}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\Shaders\PostProcess">
+      <UniqueIdentifier>{7594cfac-ac10-4a19-9e7d-b0e46495dc01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\App\DebugTool">
+      <UniqueIdentifier>{174aa775-4e08-4146-af4b-d3f9c2bee33a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Effect">
+      <UniqueIdentifier>{179e165a-49e0-4c4e-babf-eb22820fb63c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\GameObjects\Obstacles">
+      <UniqueIdentifier>{359e2814-f4b0-434a-ac3d-9ff835ceca3b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\Main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Actor.cpp">
+      <Filter>Source\GameObjects\Actor</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\EnemyBase.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\EnemySpawner.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\WeakEnemy.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\StrongEnemy.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Player\Player.cpp">
+      <Filter>Source\GameObjects\Actor\Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\BossEnemy.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Colliders\CircleCollider.cpp">
+      <Filter>Source\Components\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Colliders\ColliderComponent.cpp">
+      <Filter>Source\Components\Collider</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Shapes\CircleComponent.cpp">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Shapes\RectComponent.cpp">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Shapes\Shape.cpp">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Shapes\TriangleComponent.cpp">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Component.cpp">
+      <Filter>Source\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\RenderComponent.cpp">
+      <Filter>Source\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneBase.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\SceneController.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneStage1.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneStage2.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneStart.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneTest.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Scenes\SceneTitle.cpp">
+      <Filter>Source\Scenes</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\ATK_PowerUpItem.cpp">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\DEF_PowerUpItem.cpp">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\HP_RecoveryItem.cpp">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\LifeStock_RecoveryItem.cpp">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\ColliderManager.cpp">
+      <Filter>Source\App\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\GameDataManager.cpp">
+      <Filter>Source\App\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\GameManager.cpp">
+      <Filter>Source\App\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\DrawRenderer.cpp">
+      <Filter>Source\App\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\GameObject.cpp">
+      <Filter>Source\GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\FileAccesser.cpp">
+      <Filter>Source\Utility\SaveLoad</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Singleton\SingletonController.cpp">
+      <Filter>Source\Utility\Singleton</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Easing.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\KeyConfig.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\UI\Button.cpp">
+      <Filter>Source\Components\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\EventSystem.cpp">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\ControllerGUI.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Controller.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Enemies\NormalEnemy.cpp">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Game.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\SliderFloat.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Ambient\StageBG.cpp">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Camera.cpp">
+      <Filter>Source\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\CameraObject.cpp">
+      <Filter>Source\GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\ObjectShake.cpp">
+      <Filter>Source\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Times.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\HitStop.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\GameClearController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\GameOverController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\PauseController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\PhaseChangeController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\StageStartController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\UIController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\UI\Gage.cpp">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\SoundManager.cpp">
+      <Filter>Source\App\Manager</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Ambient\ForeGroundSpawner.cpp">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\UI\HealthBarController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Manager\SoundManager.cpp" />
+    <ClCompile Include="Source\Utility\RandomModule.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Ambient\ForeGroundObject.cpp">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\Volume.cpp">
+      <Filter>Source\Components</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Flash.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\BulletPoolObj.cpp">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\DebugTool\DebugInfo.cpp">
+      <Filter>Source\App\DebugTool</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\DebugTool\Console.cpp">
+      <Filter>Source\App\DebugTool</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\Bullet.cpp">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\ShotPattern\CircleShot.cpp">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\ShotPattern\SingleShot.cpp">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\ShotPattern\SpiralShot.cpp">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\ShotPattern\WideShot.cpp">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\BossHpBar.cpp">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\BossHpBarController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\LifeStockController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Components\UI\Text.cpp">
+      <Filter>Source\Components\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\EffectBase.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\ExplosionEffect.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\HealEffect.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Utility\Textures.cpp">
+      <Filter>Source\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\BossHpBar.cpp" />
+    <ClCompile Include="Source\GameObjects\UI\LifeStockController.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\ShotPattern\LaserShot.cpp">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Bullet\Laser.cpp">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\AttackModeUI.cpp">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\App\Flash.cpp">
+      <Filter>Source\App</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Actors\Obstacles\Obstacle.cpp">
+      <Filter>Source\GameObjects\Obstacles</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\DEF_PowerUpEffect.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\ATK_PowerUpEffect.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Effect\LifeStock_RecoveryEffect.cpp">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\UI\ButtonIcon.cpp">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\ItemBase.cpp">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\GameObjects\Items\ItemBase.cpp" />
+    <ClCompile Include="Source\GameObjects\UI\ButtonTutorial.cpp">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="App\icon.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\8.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\16.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\32.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\64.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\128.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\engine\texture\box-shadow\256.png">
+      <Filter>Resource Files\engine\texture\box-shadow</Filter>
+    </Image>
+    <Image Include="App\example\particle.png">
+      <Filter>Resource Files\example</Filter>
+    </Image>
+    <Image Include="App\example\siv3d-kun.png">
+      <Filter>Resource Files\example</Filter>
+    </Image>
+    <Image Include="App\example\windmill.png">
+      <Filter>Resource Files\example</Filter>
+    </Image>
+    <Image Include="App\example\bay.jpg">
+      <Filter>Resource Files\example</Filter>
+    </Image>
+    <Image Include="App\example\gif\test.gif">
+      <Filter>Resource Files\example\gif</Filter>
+    </Image>
+    <Image Include="App\example\spritesheet\siv3d-kun-16.png">
+      <Filter>Resource Files\example\spritesheet</Filter>
+    </Image>
+    <Image Include="App\example\texture\earth.jpg">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\texture\grass.jpg">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\texture\ground.jpg">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\texture\rock.jpg">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\texture\uv.png">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\texture\wood.jpg">
+      <Filter>Resource Files\example\texture</Filter>
+    </Image>
+    <Image Include="App\example\obj\bark.jpg">
+      <Filter>Resource Files\example\obj</Filter>
+    </Image>
+    <Image Include="App\example\obj\leaves.png">
+      <Filter>Resource Files\example\obj</Filter>
+    </Image>
+    <Image Include="App\example\obj\pine_leaves_red.png">
+      <Filter>Resource Files\example\obj</Filter>
+    </Image>
+    <Image Include="App\example\obj\siv3d-kun.png">
+      <Filter>Resource Files\example\obj</Filter>
+    </Image>
+    <Image Include="App\example\obj\siv3d-kun-eye.png">
+      <Filter>Resource Files\example\obj</Filter>
+    </Image>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="App\Resource.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="App\dll\soundtouch\COPYING.TXT">
+      <Filter>Resource Files\dll\soundtouch</Filter>
+    </Text>
+    <Text Include="App\engine\font\fontawesome\LICENSE.txt">
+      <Filter>Resource Files\engine\font\fontawesome</Filter>
+    </Text>
+    <Text Include="App\engine\soundfont\GMGSx.sf2.txt">
+      <Filter>Resource Files\engine\soundfont</Filter>
+    </Text>
+    <Text Include="App\example\font\DotGothic16\OFL.txt">
+      <Filter>Resource Files\example\font\DotGothic16</Filter>
+    </Text>
+    <Text Include="App\example\font\RocknRoll\OFL.txt">
+      <Filter>Resource Files\example\font\RocknRoll</Filter>
+    </Text>
+    <Text Include="App\example\midi\test.txt">
+      <Filter>Resource Files\example\midi</Filter>
+    </Text>
+    <Text Include="App\example\spritesheet\siv3d-kun-16.txt">
+      <Filter>Resource Files\example\spritesheet</Filter>
+    </Text>
+    <Text Include="App\example\svg\README.txt">
+      <Filter>Resource Files\example\svg</Filter>
+    </Text>
+    <Text Include="App\example\texture\credit.txt">
+      <Filter>Resource Files\example\texture</Filter>
+    </Text>
+    <Text Include="App\example\video\river.txt">
+      <Filter>Resource Files\example\video</Filter>
+    </Text>
+    <Text Include="App\example\obj\credit.txt">
+      <Filter>Resource Files\example\obj</Filter>
+    </Text>
+    <Text Include="App\example\txt\jp.txt">
+      <Filter>Resource Files\example\txt</Filter>
+    </Text>
+    <Text Include="App\example\txt\kr.txt">
+      <Filter>Resource Files\example\txt</Filter>
+    </Text>
+    <Text Include="App\example\txt\sc.txt">
+      <Filter>Resource Files\example\txt</Filter>
+    </Text>
+    <Text Include="App\example\txt\en.txt">
+      <Filter>Resource Files\example\txt</Filter>
+    </Text>
+    <Text Include="App\example\LICENSE.txt">
+      <Filter>Resource Files\example</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App\dll\soundtouch\SoundTouch_x64.dll">
+      <Filter>Resource Files\dll\soundtouch</Filter>
+    </None>
+    <None Include="App\engine\font\fontawesome\fontawesome-brands.otf.zstdcmp">
+      <Filter>Resource Files\engine\font\fontawesome</Filter>
+    </None>
+    <None Include="App\engine\font\fontawesome\fontawesome-solid.otf.zstdcmp">
+      <Filter>Resource Files\engine\font\fontawesome</Filter>
+    </None>
+    <None Include="App\engine\font\materialdesignicons\license.md">
+      <Filter>Resource Files\engine\font\materialdesignicons</Filter>
+    </None>
+    <None Include="App\engine\font\materialdesignicons\materialdesignicons-webfont.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\materialdesignicons</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-black.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-bold.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-heavy.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-light.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-medium.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-regular.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\mplus-1p-thin.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\mplus\LICENSE_E">
+      <Filter>Resource Files\engine\font\mplus</Filter>
+    </None>
+    <None Include="App\engine\font\noto-cjk\LICENSE">
+      <Filter>Resource Files\engine\font\noto-cjk</Filter>
+    </None>
+    <None Include="App\engine\font\noto-cjk\NotoSansCJK-Regular.ttc.zstdcmp">
+      <Filter>Resource Files\engine\font\noto-cjk</Filter>
+    </None>
+    <None Include="App\engine\font\noto-cjk\NotoSansJP-Regular.otf.zstdcmp">
+      <Filter>Resource Files\engine\font\noto-cjk</Filter>
+    </None>
+    <None Include="App\engine\font\noto-emoji\LICENSE">
+      <Filter>Resource Files\engine\font\noto-emoji</Filter>
+    </None>
+    <None Include="App\engine\font\noto-emoji\NotoColorEmoji.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\noto-emoji</Filter>
+    </None>
+    <None Include="App\engine\font\noto-emoji\NotoEmoji-Regular.ttf.zstdcmp">
+      <Filter>Resource Files\engine\font\noto-emoji</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\apply_srgb_curve.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\bitmapfont.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\copy.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\forward3d.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\fullscreen_triangle.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\gaussian_blur_9.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\line3d.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\msdffont.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\msdffont_outline.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\msdffont_outlineshadow.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\msdffont_shadow.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\msdfprint.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\round_dot.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sdffont.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sdffont_outline.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sdffont_outlineshadow.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sdffont_shadow.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\shape.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sky.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\square_dot.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\texture.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\forward3d.vs">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\fullscreen_triangle.vs">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\line3d.vs">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\sprite.vs">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\msdffont.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\msdffont_outline.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\msdffont_outlineshadow.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\msdffont_shadow.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\msdfprint.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\round_dot.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sdffont.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sdffont_outline.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sdffont_outlineshadow.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sdffont_shadow.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\shape.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sky.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\sprite.vert">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\square_dot.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\texture.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\apply_srgb_curve.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\bitmapfont.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\copy.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\forward3d.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\forward3d.vert">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\fullscreen_triangle.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\fullscreen_triangle.vert">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\gaussian_blur_9.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\line3d.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\line3d.vert">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\soundfont\GMGSx.sf2.zstdcmp">
+      <Filter>Resource Files\engine\soundfont</Filter>
+    </None>
+    <None Include="App\example\font\DotGothic16\README.md">
+      <Filter>Resource Files\example\font\DotGothic16</Filter>
+    </None>
+    <None Include="App\example\font\DotGothic16\README-JP.md">
+      <Filter>Resource Files\example\font\DotGothic16</Filter>
+    </None>
+    <None Include="App\example\font\RocknRoll\README.md">
+      <Filter>Resource Files\example\font\RocknRoll</Filter>
+    </None>
+    <None Include="App\example\font\RocknRoll\README-JP.md">
+      <Filter>Resource Files\example\font\RocknRoll</Filter>
+    </None>
+    <None Include="App\example\geojson\countries.geojson">
+      <Filter>Resource Files\example\geojson</Filter>
+    </None>
+    <None Include="App\example\json\empty.json">
+      <Filter>Resource Files\example\json</Filter>
+    </None>
+    <None Include="App\example\json\invalid-blank.json">
+      <Filter>Resource Files\example\json</Filter>
+    </None>
+    <None Include="App\example\json\invalid-syntax.json">
+      <Filter>Resource Files\example\json</Filter>
+    </None>
+    <None Include="App\example\json\test.json">
+      <Filter>Resource Files\example\json</Filter>
+    </None>
+    <None Include="App\example\json\config.json">
+      <Filter>Resource Files\example\json</Filter>
+    </None>
+    <None Include="App\example\midi\test.mid">
+      <Filter>Resource Files\example\midi</Filter>
+    </None>
+    <None Include="App\example\svg\cat.svg">
+      <Filter>Resource Files\example\svg</Filter>
+    </None>
+    <None Include="App\example\svg\turtle.svg">
+      <Filter>Resource Files\example\svg</Filter>
+    </None>
+    <None Include="App\example\zip\zip_test.zip">
+      <Filter>Resource Files\example\zip</Filter>
+    </None>
+    <None Include=".editorconfig" />
+    <None Include="App\example\obj\blacksmith.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal1.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal2.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal3.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\mill.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\pine.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\siv3d-kun.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\tree.mtl">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\blacksmith.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal3.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal2.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\crystal1.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\mill.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\pine.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\siv3d-kun.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\obj\tree.obj">
+      <Filter>Resource Files\example\obj</Filter>
+    </None>
+    <None Include="App\example\csv\config.csv">
+      <Filter>Resource Files\example\csv</Filter>
+    </None>
+    <None Include="App\example\ini\config.ini">
+      <Filter>Resource Files\example\ini</Filter>
+    </None>
+    <None Include="App\example\script\paint.as">
+      <Filter>Resource Files\example\script</Filter>
+    </None>
+    <None Include="App\example\script\piano.as">
+      <Filter>Resource Files\example\script</Filter>
+    </None>
+    <None Include="App\example\script\test.as">
+      <Filter>Resource Files\example\script</Filter>
+    </None>
+    <None Include="App\example\script\breakout.as">
+      <Filter>Resource Files\example\script</Filter>
+    </None>
+    <None Include="App\example\script\hello.as">
+      <Filter>Resource Files\example\script</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\game_of_life.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\grayscale.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\homography.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\homography.vert">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\multi_texture_blend.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\multi_texture_mask.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\poisson_disk.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\posterize.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\rgb_shift.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\rgb_to_bgr.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\soft_shape.vert">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\swirl.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\terrain_forward.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\terrain_forward.vert">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\terrain_normal.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default2d.vert">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default2d_shape.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default2d_texture.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default3d_forward.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default3d_forward.vert">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\extract_bright_linear.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\forward_fog.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\forward_triplanar.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\default2d.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\default3d_forward.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\extract_bright_linear.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\forward_fog.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\forward_triplanar.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\game_of_life.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\grayscale.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\homography.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\multi_texture_blend.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\multi_texture_mask.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\poisson_disk.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\posterize.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\rgb_shift.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\rgb_to_bgr.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\soft_shape.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\swirl.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\terrain_forward.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\terrain_normal.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\example\toml\config.toml">
+      <Filter>Resource Files\example\toml</Filter>
+    </None>
+    <None Include="App\example\toml\test.toml">
+      <Filter>Resource Files\example\toml</Filter>
+    </None>
+    <None Include="App\engine\font\min\LICENSE">
+      <Filter>Resource Files\engine\font\min</Filter>
+    </None>
+    <None Include="App\engine\font\min\siv3d-min.woff">
+      <Filter>Resource Files\engine\font\min</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default3d_forward_shadow_depth.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\glsl\default3d_forward_shadow_shading.frag">
+      <Filter>Resource Files\example\shader\glsl</Filter>
+    </None>
+    <None Include="App\example\shader\hlsl\default3d_forward_shadow.hlsl">
+      <Filter>Resource Files\example\shader\hlsl</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\quad_warp.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\quad_warp.vs">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\gaussian_blur_5.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\d3d11\gaussian_blur_13.ps">
+      <Filter>Resource Files\engine\shader\d3d11</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\quad_warp.vert">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\gaussian_blur_5.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\gaussian_blur_13.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="App\engine\shader\glsl\quad_warp.frag">
+      <Filter>Resource Files\engine\shader\glsl</Filter>
+    </None>
+    <None Include="cpp.hint" />
+    <None Include="App\Assets\Shaders\UVScroll.hlsl">
+      <Filter>Resource Files\Shaders</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\PostProcess\PostProcess.hlsl">
+      <Filter>Resource Files\Shaders\PostProcess</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\PostProcess\GaussianH.hlsl">
+      <Filter>Resource Files\Shaders\PostProcess</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\PostProcess\Luminance.hlsl">
+      <Filter>Resource Files\Shaders\PostProcess</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\PS_PhaseNumUV.hlsl">
+      <Filter>Resource Files\Shaders</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\PostProcess\GaussianV.hlsl">
+      <Filter>Resource Files\Shaders\PostProcess</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\ChangeUV.hlsl">
+      <Filter>Resource Files\Shaders</Filter>
+    </None>
+    <None Include="App\Assets\Shaders\MonochromeMask.hlsl">
+      <Filter>Resource Files\Shaders</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="App\example\test.mp3">
+      <Filter>Resource Files\example</Filter>
+    </Media>
+    <Media Include="App\example\video\river.mp4">
+      <Filter>Resource Files\example\video</Filter>
+    </Media>
+    <Media Include="App\example\shot.mp3">
+      <Filter>Resource Files\example</Filter>
+    </Media>
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="App\example\font\DotGothic16\DotGothic16-Regular.ttf">
+      <Filter>Resource Files\example\font\DotGothic16</Filter>
+    </Font>
+    <Font Include="App\example\font\RocknRoll\RocknRollOne-Regular.ttf">
+      <Filter>Resource Files\example\font\RocknRoll</Filter>
+    </Font>
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="App\example\objdetect\haarcascade\face_anime.xml">
+      <Filter>Resource Files\example\objdetect\haarcascade</Filter>
+    </Xml>
+    <Xml Include="App\example\objdetect\haarcascade\frontal_catface.xml">
+      <Filter>Resource Files\example\objdetect\haarcascade</Filter>
+    </Xml>
+    <Xml Include="App\example\objdetect\haarcascade\frontal_face_alt2.xml">
+      <Filter>Resource Files\example\objdetect\haarcascade</Filter>
+    </Xml>
+    <Xml Include="App\example\objdetect\haarcascade\eye.xml">
+      <Filter>Resource Files\example\objdetect\haarcascade</Filter>
+    </Xml>
+    <Xml Include="App\example\xml\config.xml">
+      <Filter>Resource Files\example\xml</Filter>
+    </Xml>
+    <Xml Include="App\example\xml\test.xml">
+      <Filter>Resource Files\example\xml</Filter>
+    </Xml>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>Source</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Actor.h">
+      <Filter>Source\GameObjects\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\EnemyBase.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\EnemySpawner.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\WeakEnemy.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\StrongEnemy.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Player\Player.h">
+      <Filter>Source\GameObjects\Actor\Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\BossEnemy.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Colliders\CircleCollider.h">
+      <Filter>Source\Components\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Colliders\ColliderComponent.h">
+      <Filter>Source\Components\Collider</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Shapes\CircleComponent.h">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Shapes\RectComponent.h">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Shapes\Shape.h">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Shapes\TriangleComponent.h">
+      <Filter>Source\Components\Shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Component.h">
+      <Filter>Source\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\RenderComponent.h">
+      <Filter>Source\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneBase.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\SceneController.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneStage1.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneStage2.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneStart.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneTest.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Scenes\SceneTitle.h">
+      <Filter>Source\Scenes</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Items\ATK_PowerUpItem.h">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Items\DEF_PowerUpItem.h">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Items\HP_RecoveryItem.h">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Items\ItemBase.h">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Items\LifeStock_RecoveryItem.h">
+      <Filter>Source\GameObjects\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\ColliderManager.h">
+      <Filter>Source\App\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\GameDataManager.h">
+      <Filter>Source\App\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\GameManager.h">
+      <Filter>Source\App\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\DrawRenderer.h">
+      <Filter>Source\App\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\GameObject.h">
+      <Filter>Source\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\FileAccesser.h">
+      <Filter>Source\Utility\SaveLoad</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Singleton\SingletonController.h">
+      <Filter>Source\Utility\Singleton</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Singleton\Singleton.h">
+      <Filter>Source\Utility\Singleton</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Config.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Easing.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\KeyConfig.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\UI\Button.h">
+      <Filter>Source\Components\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\EventSystem.h">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\ControllerGUI.h">
+      <Filter>Source\App</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Controller.h">
+      <Filter>Source\App</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Enemies\NormalEnemy.h">
+      <Filter>Source\GameObjects\Actor\Enemies</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Game.h">
+      <Filter>Source\App</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\SliderFloat.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Transform.h">
+      <Filter>Source\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\StageBG.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Times.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\HitStop.h">
+      <Filter>Source\App</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\GameClearController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\GameOverController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\PauseController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\PhaseChangeController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\StageStartController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\UIController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\UI\Gage.h">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Manager\SoundManager.h">
+      <Filter>Source\App\Manager</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\ForeGroundSpawner.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\UI\HealthBarController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\Volume.h">
+      <Filter>Source\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\PostProcess.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\RandomModule.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\ForeGroundObject.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\ForeGroundObject.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\Flash.h">
+      <Filter>Source\App</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\ForeGroundObject.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Ambient\ForeGroundObject.h">
+      <Filter>Source\GameObjects\Ambient</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Parameters.h">
+      <Filter>Source\GameObjects\Actor</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\BulletPoolObj.h">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\DebugTool\DebugInfo.h">
+      <Filter>Source\App\DebugTool</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\App\DebugTool\Console.h">
+      <Filter>Source\App\DebugTool</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\Bullet.h">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\CircleShot.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\IShotPattern.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\SingleShot.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\SpiralShot.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\BossHpBar.h">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\BossHpBarController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\LifeStockController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\UI\Text.h">
+      <Filter>Source\Components\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\EffectBase.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\ExplosionEffect.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\HealEffect.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Textures.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\LaserShot.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\Laser.h">
+      <Filter>Source\GameObjects\Bullet</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\BossHpBar.h" />
+    <ClInclude Include="Source\GameObjects\UI\LifeStockController.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\AttackModeUI.h">
+      <Filter>Source\GameObjects\UI\Controller</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Actors\Obstacles\Obstacle.h">
+      <Filter>Source\GameObjects\Obstacles</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\DEF_PowerUpEffect.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\ATK_PowerUpEffect.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Effect\LifeStock_RecoveryEffect.h">
+      <Filter>Source\GameObjects\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\Bullet\ShotPattern\WideShot.h">
+      <Filter>Source\GameObjects\Bullet\ShotPattern</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\ButtonIcon.h">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\ButtonTutorial.h">
+      <Filter>Source\GameObjects\UI</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Components\Camera.h">
+      <Filter>Source\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\CameraObject.h">
+      <Filter>Source\GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Components\ObjectShake.h">
+      <Filter>Source\Components</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Utility\Utility.h">
+      <Filter>Source\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\GameObjects\UI\StageStartController.h" />
+  </ItemGroup>
+</Project>
